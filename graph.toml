@@ -1,0 +1,20 @@
+version = 1
+namespace = "unishop"
+table = "modules_graph"
+primary_key = ["id"]
+
+[[columns]]
+name = "id"
+ty = "str"
+required = true
+[[columns]]
+name = "parent"
+ty = "str"
+[[relations]]
+name = "requires"
+from_col = "parent"
+bidirectional = true
+[relations.target]
+namespace = "unishop"
+table = "modules_graph"
+pk = "id"

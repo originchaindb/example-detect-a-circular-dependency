@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "Editor",
+      "parent": "Fonts"
+    },
+    {
+      "id": "Fonts",
+      "parent": "Editor"
+    },
+    {
+      "id": "Theme",
+      "parent": "Fonts"
+    }
+  ],
+  [
+    {
+      "a.id": "Editor",
+      "b.id": "Fonts"
+    }
+  ]
+]
