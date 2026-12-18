@@ -1,6 +1,6 @@
 # Detect a circular dependency
 
-**Software packages** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3402) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#detect-a-circular-dependency)
+**Software packages** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3402)
 
 **Why does this installer keep coming back?** A package installer tries to load one module before another. If each waits for the other, the installer can keep going in circles.
 
